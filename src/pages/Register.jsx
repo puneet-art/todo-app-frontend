@@ -24,7 +24,7 @@ export default function Register() {
       });
 
       alert(
-        "Registered successfully. Please verify email (check backend console)."
+        "Registered successfully! Please login to continue."
       );
       navigate("/login");
     } catch (err) {
